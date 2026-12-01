@@ -1,0 +1,14 @@
+C:\Users\Uzuin\RiderProjects\Week5workshop\Week5workshop\bin\Debug\net10.0\Week5workshop.exe
+C:\Users\Uzuin\RiderProjects\Week5workshop\Week5workshop\bin\Debug\net10.0\Week5workshop.deps.json
+C:\Users\Uzuin\RiderProjects\Week5workshop\Week5workshop\bin\Debug\net10.0\Week5workshop.runtimeconfig.json
+C:\Users\Uzuin\RiderProjects\Week5workshop\Week5workshop\bin\Debug\net10.0\Week5workshop.dll
+C:\Users\Uzuin\RiderProjects\Week5workshop\Week5workshop\bin\Debug\net10.0\Week5workshop.pdb
+C:\Users\Uzuin\RiderProjects\Week5workshop\Week5workshop\obj\Debug\net10.0\Week5workshop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Uzuin\RiderProjects\Week5workshop\Week5workshop\obj\Debug\net10.0\Week5workshop.AssemblyInfoInputs.cache
+C:\Users\Uzuin\RiderProjects\Week5workshop\Week5workshop\obj\Debug\net10.0\Week5workshop.AssemblyInfo.cs
+C:\Users\Uzuin\RiderProjects\Week5workshop\Week5workshop\obj\Debug\net10.0\Week5workshop.csproj.CoreCompileInputs.cache
+C:\Users\Uzuin\RiderProjects\Week5workshop\Week5workshop\obj\Debug\net10.0\Week5workshop.dll
+C:\Users\Uzuin\RiderProjects\Week5workshop\Week5workshop\obj\Debug\net10.0\refint\Week5workshop.dll
+C:\Users\Uzuin\RiderProjects\Week5workshop\Week5workshop\obj\Debug\net10.0\Week5workshop.pdb
+C:\Users\Uzuin\RiderProjects\Week5workshop\Week5workshop\obj\Debug\net10.0\Week5workshop.genruntimeconfig.cache
+C:\Users\Uzuin\RiderProjects\Week5workshop\Week5workshop\obj\Debug\net10.0\ref\Week5workshop.dll
